@@ -1,0 +1,7 @@
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\bin\Debug\add_array.exe.config
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\bin\Debug\add_array.exe
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\bin\Debug\add_array.pdb
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\obj\Debug\add_array.csproj.AssemblyReference.cache
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\obj\Debug\add_array.csproj.CoreCompileInputs.cache
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\obj\Debug\add_array.exe
+C:\Users\noorp\OneDrive\Desktop\project\add_array\add_array\obj\Debug\add_array.pdb
